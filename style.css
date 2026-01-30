@@ -1,0 +1,26 @@
+body {
+    font-family: serif;
+    background-color: #ac7392;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #860847;
+}
+
+form {
+    max-width: 300px;
+    margin: 0 auto;
+    background-color: #eb3d94;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    color: bisque;
+    font-weight: bold;
+}
